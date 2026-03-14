@@ -1,0 +1,214 @@
+body{
+    background: linear-gradient(to right,#1e3c72,#2a5298);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    font-size: 40px;
+}
+
+h2{
+    font-size: 30px;
+}
+
+h3{
+    font-size: 22px;
+}
+
+p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+img{
+    border-radius: 10px;
+    margin: 10px;
+}
+
+button{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #1e7e34;
+}
+
+a{
+    color: yellow;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+h3{
+color: rgb(30, 255, 0);
+}
+h1{
+  text-align: center;
+    background: linear-gradient(to bottom,  rgb(145, 255, 0) 30%);
+    -webkit-background-clip: text;
+    color: transparent;
+     text-shadow: 2px 2px 6px yellow 70%;
+}
+h2{
+    color: rgb(0, 248, 227);
+}
+
+p{
+    color: #000000e1;   /* black */
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button{
+    background-color: #00ff40;   /* Nice Green Color */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #33ff00;
+}
+
+.scoreboard{
+    font-size: 28px;
+    color: #ff6a00;
+    font-weight: bold;
+}
+/* style.css */
+body {
+    /* بیک گراؤنڈ: Left = Pink, Right = Blue، smooth gradient */
+    background: linear-gradient(to right, pink, blue);
+
+    /* پورے ونڈو کو کور کرنے کے لیے */
+    height: 100vh;
+    margin: 0;
+
+    /* ٹیکسٹ سنٹر کرنے کے لیے (optional) */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+    color: white; /* ٹیکسٹ کا کلر تاکہ بلو اور پنک پر readable ہو */
+    text-align: center;
+}
+h1{
+  color: aqua;
+}
+/* بٹن کے لیے gradient الٹی direction میں */
+button {
+    background: linear-gradient(to right, blue, pink); /* اب left = blue, right = pink */
+    color: white; /* text readable رہے */
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+#main-container {
+    /* بیک گراؤنڈ gradient */
+    background: linear-gradient(to right, pink, blue);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+/* buttons کے لیے gradient opposite direction */
+#main-container button {
+    background: linear-gradient(to right, blue, pink);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#main-container button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* headings اور paragraphs margin spacing */
+#main-container h1, 
+#main-container h2, 
+#main-container h3, 
+#main-container p {
+    margin: 10px 0;
+}
+
+/* image spacing */
+#main-container img {
+    margin: 10px 0;
+}
+/* top section center align */
+#top-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* container for name + photo */
+#name-photo-container {
+    display: flex;
+    align-items: center; /* vertically center text and photo */
+    gap: 15px; /* space between photo and text */
+    margin-top: 10px;
+}
+
+/* circular photo with bright blue glow (light-on effect) */
+.name-photo {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%; /* circle */
+    object-fit: cover;
+    border: 3px solid rgba(255,255,255,0.3); /* optional soft border */
+    /* bright blue glow */
+    box-shadow: 0 0 25px 5px rgba(0, 150, 255, 0.8);
+}
+
+/* Name text styling */
+#name-photo-container h2 {
+    color: white; /* text readable */
+    font-size: 24px;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(0,150,255,0.7); /* light blue text glow */
+}
+/* container already flex: photo + text */
+#name-photo-container h2 {
+    font-size: 24px;
+    margin: 0;
+
+    /* gradient text */
+    background: linear-gradient(to bottom, rgb(1, 162, 255), rgb(0, 197, 0)); /* top white, bottom green */
+    -webkit-background-clip: text; /* gradient apply to text only */
+    -webkit-text-fill-color: transparent; /* make text fill transparent to show gradient */
+    
+    text-shadow: 0 0 10px rgba(0,255,0,0.3); /* optional soft green glow around text */
+}
